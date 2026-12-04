@@ -1,0 +1,3 @@
+Mi primer laboratorio de ciberseguridad de Kali linux
+Herramientas: Nmap, Wireshark y Metasploit
+Aprendiendo con ChatGPT

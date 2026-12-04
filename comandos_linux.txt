@@ -1,0 +1,103 @@
+# KALI LINUX – COMANDOS APRENDIDOS
+Usuario: samurai
+Equipo: kali-lenovo
+
+## 1. CONOCER EL SISTEMA
+
+| Comando | Función |
+|---|---|
+| `pwd` | Mostrar en qué directorio estamos. |
+| `ls` | Listar archivos y carpetas. |
+| `ls -l` | Mostrar listado detallado. |
+| `ls -la` | Mostrar también archivos ocultos. |
+| `cd ~` | Ir al directorio personal. |
+| `cd` | Regresar al directorio personal. |
+| `cd ..` | Subir un nivel en el sistema. |
+| `cd Descargas` | Entrar en una carpeta. |
+
+## 2. CREAR CARPETAS
+
+| Comando | Función |
+|---|---|
+| `mkdir Laboratorios` | Crear una carpeta. |
+| `mkdir Nmap` | Crear carpeta Nmap. |
+| `mkdir Wireshark` | Crear carpeta Wireshark. |
+| `mkdir Metasploit` | Crear carpeta Metasploit. |
+
+## 3. CREAR ARCHIVOS DE TEXTO
+
+| Comando | Función |
+|---|---|
+| `touch registro.txt` | Crear un archivo vacío. |
+| `echo "texto" > archivo.txt` | Escribir y reemplazar contenido. |
+| `echo "texto" >> archivo.txt` | Agregar contenido al final. |
+| `cat registro.txt` | Mostrar el contenido del archivo. |
+| `nano registro.txt` | Abrir el archivo para editarlo. |
+| `wc -l registro.txt` | Contar las líneas del archivo. |
+
+## 4. EDITAR ARCHIVOS CON NANO
+
+Comando:
+
+`nano registro.txt`
+
+Dentro de Nano:
+
+- `Ctrl + O`: guardar.
+- `Enter`: confirmar el nombre.
+- `Ctrl + X`: salir.
+
+## 5. MOVER Y RENOMBRAR
+
+| Comando | Función |
+|---|---|
+| `mv archivo.txt nuevo.txt` | Renombrar un archivo. |
+| `mv carpeta archivo/` | Mover un archivo o carpeta. |
+| `mv Wireshart Wireshark` | Corregir el nombre de una carpeta. |
+
+## 6. ESTRUCTURA DE NUESTRO LABORATORIO
+
+Ubicación:
+
+`/home/samurai/Laboratorios`
+
+Estructura creada:
+
+```text
+Laboratorios/
+├── Metasploit/
+├── Nmap/
+├── Wireshark/
+└── registro.txt
+```
+
+Contenido actual de `registro.txt`:
+
+```text
+Mi primer laboratorio de ciberseguridad de Kali linux
+Herramientas: Nmap, Wireshark y Metasploit
+Aprendiendo con ChatGPT
+```
+
+## 7. CONCEPTOS IMPORTANTES
+
+- `/` representa la raíz del sistema Linux.
+- `~` representa el directorio personal del usuario.
+- `/home/samurai` es nuestro directorio personal.
+- Linux distingue entre mayúsculas y minúsculas.
+- `Registro.txt` y `registro.txt` son archivos diferentes.
+- `sudo` permite ejecutar operaciones administrativas.
+- La terminal interpreta los comandos que escribimos.
+
+## 8. HERRAMIENTAS INSTALADAS
+
+- Nmap
+- Wireshark
+- Burp Suite
+- Metasploit Framework
+- Python 3
+- Git
+- Docker
+- VirtualBox
+- Sublime Text
+
